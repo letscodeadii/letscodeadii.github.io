@@ -74,8 +74,8 @@ http://localhost:8000
 |---|---|
 | LinkedIn | [letsconnectadii](https://www.linkedin.com/) |
 | GitHub | [letscodeadii](https://github.com/letscodeadii) |
-| X | [letstalkdii](https://x.com/) |
-| Instagram | [letstalkdii](https://www.instagram.com/) |
+| X | [letstalkadii](https://x.com/) |
+| Instagram | [letstalkadii](https://www.instagram.com/) |
 
 *Replace placeholder social links with your exact profile URLs before publishing.*
 
