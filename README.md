@@ -1,21 +1,19 @@
-# Aditya Singh — Portfolio Website
+# 👨‍💻 Aditya Singh | Personal Portfolio
 
-A responsive portfolio website with a clean, light professional theme.
+A modern, responsive, and professional personal portfolio website showcasing my skills, projects, education, resume, and professional journey as a Software Engineer.
 
-## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in a browser.
+Designed with a clean, minimal, and light-themed interface to provide a smooth browsing experience across desktop, tablet, and mobile devices.
 
-For a local server, run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+## 🌐 Live Portfolio
 
-## Included
-- `index.html` — portfolio content
-- `style.css` — responsive styling
-- `script.js` — mobile navigation and current year
-- `assets/aditya-singh.jpg` — supplied profile photo, displayed in a circular frame
-- `assets/Aditya-Singh-Resume.pdf` — supplied resume
+**Visit my portfolio:**  
+https://letscodeadii.github.io/
 
-## Social links
-LinkedIn: `letsconnectadii` · GitHub: `letscodeadii` · X / Instagram: `letstalkdii`
+## ✨ Features
 
-Please verify the profile URLs before publishing. The project GitHub link currently points to your GitHub profile; replace it with the direct Smart College ERP repository URL if available.
+- Clean and modern professional design
+- Fully responsive layout
+- Professional profile photo
+- About Me section
+- Technical skills and technologies
+- Education and qualifications
